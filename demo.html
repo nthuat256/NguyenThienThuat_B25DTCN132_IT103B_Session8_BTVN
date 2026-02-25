@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let students = ["An","Hieu","Hung","Long","Linh"];
+    let scores= [7,9,8,7,8];
+    // /*forEach duyệt mảng*/
+    // students.forEach(function(element,index,arr) => {
+    //     console.log("giá trị phần tử:",element);
+    //     console.log("chỉ số phần tử:",index);//thứ tự
+    //     console.log("mảng ban đầu:",arr);
+    // })//đuyệt qua từng phần tử
+
+    //     /*map*/
+    //    let newScores=scores.map((element,index)=>{
+    //     });
+    //     console.log(newScores);//trả về phụ thuộc vào mảng {}
+
+    // /*filter*/
+    // let temp = students.filter((element,index)=>{element.includes("i");})
+    // let goodScore = scores.filter(element => element >= 9);
+    // console.log(temp);
+
+    // /*some & every*/
+    // let check = scores.every((element)=>{element>=0});
+    // let check = scores.some((element)=> element<0)
+    // console.log(check);
+
+    // /*find & findIndex*/
+    // let findIndex = students.find((element)=>element=== "An");
+    // let findIndexStudents = students.findIndex((element)=>element==="7");
+    // console.log(findIndex);
+    // console.log(findIndexStudents);
+    
+    /*reduce*/
+    // let totalSore = scores.reduce((accumulative,element,index)=>{
+    //     accumulative += element;
+    //     console.log("giá trị tích lũy phần tử thứ",index);
+    //     console.log(accumulative);
+    //     return accumulative;
+    // }, 0 );// giá trị khởi đầu
+    // let totalSore = scores.reduce((accumulative,element,index)=>{
+    //     return accumulative + element;
+    // })
+    // console.log(totalSore);
+
+    </script>
+</body>
+</html>
